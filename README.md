@@ -69,7 +69,7 @@ public class Hello {
 
 <br><br>
 
-<img src="https://raw.githubusercontent.com/Kasinath2007/Kasinath2007/output/github-contribution-grid-snake.svg" alt="Contribution snake" />
+<img src="https://raw.githubusercontent.com/Kasinath2007/Kasinath2007/github-contribution-grid-snake.svg" alt="Contribution snake" />
 
 </div>
 
