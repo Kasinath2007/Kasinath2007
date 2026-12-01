@@ -74,8 +74,7 @@ public class Hello {
 ## 05 // GITHUB SNAPSHOT
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Kasinath2007&show_icons=true&hide_border=true&bg_color=4A1220&title_color=F5ECDC&text_color=F3E9D7&icon_color=B5532D" alt="Kasinath's GitHub statistics" />
-  <img width="49%" src="https://streak-stats.demolab.com?user=Kasinath2007&hide_border=true&background=4A1220&ring=B5532D&fire=C08B5C&currStreakLabel=F5ECDC&sideLabels=F3E9D7&currStreakNum=F5ECDC&sideNums=F5ECDC&dates=C08B5C" alt="Kasinath's GitHub contribution streak" />
+  <img width="80%" src="https://streak-stats.demolab.com?user=Kasinath2007&hide_border=true&background=4A1220&ring=B5532D&fire=C08B5C&currStreakLabel=F5ECDC&sideLabels=F3E9D7&currStreakNum=F5ECDC&sideNums=F5ECDC&dates=C08B5C" alt="Kasinath's GitHub contribution streak" />
 </p>
 
 <img src="/divider.svg" alt="" width="100%" />
