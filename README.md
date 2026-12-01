@@ -58,17 +58,14 @@ public class Hello {
 
 ## Activity
 
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=Kasinath2007&hide_border=true&background=F3E9D7&ring=7A1F2B&fire=B5532D&currStreakLabel=7A1F2B&sideLabels=3B2623&currStreakNum=2B1A17&sideNums=2B1A17&dates=7A5C4F" alt="Contribution streak" />
 
 ## Contact
 
 <!-- EDIT: replace the placeholders, delete the rows you don't use -->
 <p align="center">
-  <a href="https://github.com/Kasinath2007"><img src="https://img.shields.io/badge/GitHub-Kasinath2007-F3E9D7?style=for-the-badge&labelColor=7A1F2B&color=F3E9D7&logo=github&logoColor=7A1F2B" alt="GitHub" /></a>
-  <a href="https://www.linkedin.com/in/kasinath2007"><img src="https://img.shields.io/badge/LinkedIn-kasinath2007-F3E9D7?style=for-the-badge&labelColor=7A1F2B&color=F3E9D7&logo=linkedin&logoColor=7A1F2B" alt="LinkedIn" /></a>
-  <a href="https://www.instagram.com/_iam.kasi_"><img src="https://img.shields.io/badge/Instagram-_iam.kasi_-F3E9D7?style=for-the-badge&labelColor=7A1F2B&color=F3E9D7&logo=instagram&logoColor=7A1F2B" alt="LinkedIn" /></a>
+  <a href="https://github.com/Kasinath2007"><img src="https://img.shields.io/badge/GitHub-Kasinath2007-F3E9D7?style=for-the-badge&labelColor=7A1F2B&color=F3E9D7&logo=github&logoColor=B5532D" alt="GitHub" /></a>
+  <a href="https://www.linkedin.com/in/kasinath2007"><img src="https://img.shields.io/badge/LinkedIn-kasinath2007-F3E9D7?style=for-the-badge&labelColor=7A1F2B&color=F3E9D7&logo=linkedin&logoColor=B5532D" alt="LinkedIn" /></a>
+  <a href="https://www.instagram.com/_iam.kasi_"><img src="https://img.shields.io/badge/Instagram-_iam.kasi_-F3E9D7?style=for-the-badge&labelColor=7A1F2B&color=F3E9D7&logo=instagram&logoColor=B5532D" alt="LinkedIn" /></a>
   <a href="mailto:kasinathsuresh2007@gmail.com"><img src="https://img.shields.io/badge/Email-say%20hello-F3E9D7?style=for-the-badge&labelColor=7A1F2B&color=F3E9D7&logo=gmail&logoColor=B5532D" alt="Email" /></a>
 </p>
 
