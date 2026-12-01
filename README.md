@@ -57,7 +57,7 @@ public class Hello {
 ## 02 // TOOLKIT
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=c,python,java,ts,react,tailwind,supabase,vite,git,github" alt="C, Python, Java, TypeScript, React, Tailwind CSS, Supabase, Vite, Git and GitHub" />
+  <img src="https://skillicons.dev/icons?i=c,python,java,ts,react,tailwind,supabase,vite,git,github,linkedin" alt="C, Python, Java, TypeScript, React, Tailwind CSS, Supabase, Vite, Git, GitHub and LinkedIn" />
 </p>
 
 <img src="/divider.svg" alt="" width="100%" />
