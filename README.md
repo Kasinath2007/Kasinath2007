@@ -8,7 +8,7 @@
 <img src="/header.svg" alt="Kasinath: C, Python, Java" width="100%" />
 
 <p align="center">
-  <img src="/typing.svg" alt="Animated typing of Kasinath S in C, Python and Java" width="90%" />
+  <img src="https://raw.githubusercontent.com/Kasinath2007/Kasinath2007/main/typing.svg?v=845e155" alt="Animated typing of Kasinath S ! in C, Python and Java" width="90%" />
 </p>
 
 <p align="center">
