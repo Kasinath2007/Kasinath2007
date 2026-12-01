@@ -54,6 +54,32 @@ public class Hello {
 
 <img src="/divider.svg" alt="" width="100%" />
 
+## 02 // TOOLKIT
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=c,python,java,ts,react,tailwind,supabase,vite,git,github" alt="C, Python, Java, TypeScript, React, Tailwind CSS, Supabase, Vite, Git and GitHub" />
+</p>
+
+<img src="/divider.svg" alt="" width="100%" />
+
+## 03 // FEATURED PROJECTS
+
+| Project | Focus | Explore |
+|---|---|---|
+| **TeamConnect** | A TypeScript collaboration workspace for teams, projects, chat, events and video meetings. | [Repository](https://github.com/Kasinath2007/TeamConnect) · [Live app](https://team-connect-five.vercel.app) |
+| **Smart File Organizer** | A Python desktop app that sorts files, detects duplicates and visualizes folder statistics. | [Repository](https://github.com/Kasinath2007/project) |
+
+<img src="/divider.svg" alt="" width="100%" />
+
+## 05 // GITHUB SNAPSHOT
+
+<p align="center">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Kasinath2007&show_icons=true&hide_border=true&bg_color=4A1220&title_color=F5ECDC&text_color=F3E9D7&icon_color=B5532D" alt="Kasinath's GitHub statistics" />
+  <img width="49%" src="https://streak-stats.demolab.com?user=Kasinath2007&hide_border=true&background=4A1220&ring=B5532D&fire=C08B5C&currStreakLabel=F5ECDC&sideLabels=F3E9D7&currStreakNum=F5ECDC&sideNums=F5ECDC&dates=C08B5C" alt="Kasinath's GitHub contribution streak" />
+</p>
+
+<img src="/divider.svg" alt="" width="100%" />
+
 ## Contact
 
 <!-- EDIT: replace the placeholders, delete the rows you don't use -->
