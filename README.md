@@ -1,77 +1,118 @@
 <!--
-  Profile README for Kasinath2007.
-  Save as README.md in a PUBLIC repo named exactly: Kasinath2007/Kasinath2007
-  Lines marked "EDIT" are sample text. Replace them with your own.
+  Profile README v2 for Kasinath2007.
+  Save as README.md in the PUBLIC repo named exactly: Kasinath2007/Kasinath2007
+  Also add .github/workflows/snake.yml (included) for the animated snake.
+  Lines marked EDIT are sample text. Replace them with your own.
 -->
 
-<img src="https://capsule-render.vercel.app/api?type=slice&color=0:0E2A2F,100:3DD6B5&height=210&text=Kasinath&fontColor=F2B134&fontSize=62&fontAlignY=42&desc=release%20notes%20for%20a%20work%20in%20progress&descColor=CFE3E0&descSize=18&descAlignY=64" alt="Kasinath: release notes for a work in progress" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF5D73,50:FFC857,100:5BE7C4&height=230&section=header&text=Kasinath&fontColor=0B132B&fontSize=64&fontAlignY=38&desc=C%20%C2%B7%20Python%20%C2%B7%20Java&descColor=0B132B&descSize=22&descAlignY=60&animation=fadeIn" alt="Kasinath: C, Python, Java" width="100%" />
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Kasinath2007&label=VISITS&color=F2B134&style=flat-square&labelColor=0E2A2F" alt="Profile visits" />
-  <img src="https://img.shields.io/badge/version-2026.12-3DD6B5?style=flat-square&labelColor=0E2A2F" alt="Version 2026.12" />
-  <img src="https://img.shields.io/badge/status-shipping-F2B134?style=flat-square&labelColor=0E2A2F" alt="Status: shipping" />
-</p>
+<div align="center">
 
-<!-- EDIT: one sentence about you -->
-Hi, I'm Kasinath. I treat my profile like a project: it ships small updates, keeps a changelog, and is never finished.
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2600&pause=800&color=FFC857&center=true&vCenter=true&width=720&height=60&lines=Hi+%F0%9F%91%8B+I%27m+Kasinath;C+%7C+printf(%22Hello,+World!%22)%3B;Python+%7C+print(%22Hello,+World!%22);Java+%7C+System.out.println(%22Hello,+World!%22)%3B;Learning+in+public,+one+commit+at+a+time+%F0%9F%9A%80" alt="Animated typing: greeting and Hello World in C, Python and Java" />
 
 <br>
 
-## Changelog
+<img src="https://komarev.com/ghpvc/?username=Kasinath2007&label=VISITORS&color=FF5D73&style=for-the-badge&labelColor=0B132B" alt="Profile visitors" />
 
-```diff
-# v2026.12  (current build)
-+ built: a GitHub stats dashboard with a contribution heatmap and streaks
-+ learning: how to ship small, finish things, and write clear commits
-+ exploring: new tools, one weekend project at a time
-- removed: waiting until I feel ready to start
+<br><br>
 
-# v2026.01  (the build before)
-+ started pushing projects to GitHub in public
-! known issue: too many ideas, not enough merged branches
-```
+<img src="https://img.shields.io/badge/C-FF5D73?style=for-the-badge&logo=c&logoColor=white&labelColor=0B132B" alt="C" />
+<img src="https://img.shields.io/badge/Python-FFC857?style=for-the-badge&logo=python&logoColor=white&labelColor=0B132B" alt="Python" />
+<img src="https://img.shields.io/badge/Java-5BE7C4?style=for-the-badge&logo=openjdk&logoColor=white&labelColor=0B132B" alt="Java" />
 
-<sub>EDIT: swap these lines for your real wins, projects and goals.</sub>
+</div>
 
 <br>
 
-## Toolbox
+## The three languages I know
 
-| Daily drivers | Learning now | Curious about |
-| :-- | :-- | :-- |
-| <img src="https://skillicons.dev/icons?i=html,css,js&theme=light" alt="HTML, CSS, JavaScript" /> | <img src="https://skillicons.dev/icons?i=python,git&theme=light" alt="Python, Git" /> | <img src="https://skillicons.dev/icons?i=linux,react&theme=light" alt="Linux, React" /> |
-
-<sub>EDIT: pick your own icons at skillicons.dev, comma separated.</sub>
-
-<br>
-
-## Numbers
-
-<table align="center">
+<table>
   <tr>
-    <td align="center" colspan="2">
-      <img src="https://streak-stats.demolab.com?user=Kasinath2007&hide_border=true&background=0E2A2F&ring=F2B134&fire=F2B134&currStreakLabel=3DD6B5&sideLabels=CFE3E0&currStreakNum=CFE3E0&sideNums=CFE3E0&dates=8FA5AE" alt="Contribution streak" />
+    <td align="center" width="33%">
+      <img src="https://skillicons.dev/icons?i=c" alt="C" height="56" /><br>
+      <b>C</b><br>
+      <sub>Close to the machine. Memory, pointers and how programs really run.</sub>
     </td>
-  </tr>
-  <tr>
-    <td>
-      <img src="https://github-readme-stats.vercel.app/api?username=Kasinath2007&show_icons=true&hide_border=true&bg_color=0E2A2F&title_color=F2B134&text_color=CFE3E0&icon_color=3DD6B5" alt="GitHub stats" />
+    <td align="center" width="33%">
+      <img src="https://skillicons.dev/icons?i=py" alt="Python" height="56" /><br>
+      <b>Python</b><br>
+      <sub>Fast to write. Scripts, automation and turning ideas into working code.</sub>
     </td>
-    <td>
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kasinath2007&layout=compact&hide_border=true&bg_color=0E2A2F&title_color=F2B134&text_color=CFE3E0" alt="Top languages" />
+    <td align="center" width="33%">
+      <img src="https://skillicons.dev/icons?i=java" alt="Java" height="56" /><br>
+      <b>Java</b><br>
+      <sub>Structured and object-oriented. Classes and bigger programs.</sub>
     </td>
   </tr>
 </table>
+
+<sub>EDIT: add what you have built with each language.</sub>
+
+<br>
+
+## Same program, three languages
+
+Print "Hello" three times.
+
+```c
+#include <stdio.h>
+
+int main(void) {
+    for (int i = 1; i <= 3; i++) printf("Hello #%d\n", i);
+    return 0;
+}
+```
+
+```python
+for i in range(1, 4):
+    print(f"Hello #{i}")
+```
+
+```java
+public class Hello {
+    public static void main(String[] args) {
+        for (int i = 1; i <= 3; i++) System.out.println("Hello #" + i);
+    }
+}
+```
+
+<br>
+
+## Activity
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=Kasinath2007&hide_border=true&background=0B132B&ring=FFC857&fire=FF5D73&currStreakLabel=5BE7C4&sideLabels=E8EEF7&currStreakNum=E8EEF7&sideNums=E8EEF7&dates=8FA5C0" alt="Contribution streak" />
+
+<br>
+
+<img src="https://github-readme-stats.vercel.app/api?username=Kasinath2007&show_icons=true&hide_border=true&bg_color=0B132B&title_color=FFC857&text_color=E8EEF7&icon_color=FF5D73" alt="GitHub stats" height="165" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kasinath2007&layout=compact&hide_border=true&bg_color=0B132B&title_color=FFC857&text_color=E8EEF7" alt="Top languages" height="165" />
+
+<br><br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Kasinath2007/Kasinath2007/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Kasinath2007/Kasinath2007/output/github-contribution-grid-snake.svg">
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/Kasinath2007/Kasinath2007/output/github-contribution-grid-snake.svg" />
+</picture>
+
+<br><br>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3200&pause=1200&color=5BE7C4&center=true&vCenter=true&width=640&lines=Write+code.+Break+it.+Fix+it.+Repeat.;Today%27s+goal%3A+one+small+commit.;Stay+curious.+Keep+building." alt="Animated motto" />
+
+</div>
 
 <br>
 
 ## Contact
 
 <!-- EDIT: replace the placeholders, delete the rows you don't use -->
-<p>
-  <a href="https://github.com/Kasinath2007"><img src="https://img.shields.io/badge/GitHub-Kasinath2007-0E2A2F?style=flat-square&logo=github&logoColor=F2B134" alt="GitHub" /></a>
-  <a href="https://www.linkedin.com/in/YOUR-HANDLE"><img src="https://img.shields.io/badge/LinkedIn-YOUR--HANDLE-0E2A2F?style=flat-square&logo=linkedin&logoColor=3DD6B5" alt="LinkedIn" /></a>
-  <a href="mailto:YOUR@EMAIL.COM"><img src="https://img.shields.io/badge/Email-say%20hello-0E2A2F?style=flat-square&logo=gmail&logoColor=F2B134" alt="Email" /></a>
+<p align="center">
+  <a href="https://github.com/Kasinath2007"><img src="https://img.shields.io/badge/GitHub-Kasinath2007-0B132B?style=for-the-badge&logo=github&logoColor=FFC857" alt="GitHub" /></a>
+  <a href="https://www.linkedin.com/in/YOUR-HANDLE"><img src="https://img.shields.io/badge/LinkedIn-YOUR--HANDLE-0B132B?style=for-the-badge&logo=linkedin&logoColor=5BE7C4" alt="LinkedIn" /></a>
+  <a href="mailto:YOUR@EMAIL.COM"><img src="https://img.shields.io/badge/Email-say%20hello-0B132B?style=for-the-badge&logo=gmail&logoColor=FF5D73" alt="Email" /></a>
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0E2A2F,100:3DD6B5&height=90&section=footer" alt="" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:5BE7C4,50:FFC857,100:FF5D73&height=120&section=footer&text=Thanks%20for%20visiting!&fontColor=0B132B&fontSize=26&animation=twinkling" alt="" width="100%" />
