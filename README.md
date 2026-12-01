@@ -5,10 +5,10 @@
   Lines marked EDIT are sample text. Replace them with your own.
 -->
 
-<img src="assets/header.svg" alt="Kasinath: C, Python, Java" width="100%" />
+<img src="/header.svg" alt="Kasinath: C, Python, Java" width="100%" />
 
 <p align="center">
-  <img src="assets/typing.svg" alt="Animated typing of Hello World in C, Python and Java" width="90%" />
+  <img src="/typing.svg" alt="Animated typing of Hello World in C, Python and Java" width="90%" />
 </p>
 
 <p align="center">
@@ -18,15 +18,15 @@
   <img src="https://img.shields.io/badge/Java-C08B5C?style=for-the-badge&logo=openjdk&logoColor=F5ECDC&labelColor=4A1220" alt="Java" />
 </p>
 
-<img src="assets/divider.svg" alt="" width="100%" />
+<img src="/divider.svg" alt="" width="100%" />
 
 ## The three languages I know
 
-<img src="assets/langs.svg" alt="C, Python and Java" width="100%" />
+<img src="/langs.svg" alt="C, Python and Java" width="100%" />
 
 <sub>EDIT: add what you have built with each language.</sub>
 
-<img src="assets/divider.svg" alt="" width="100%" />
+<img src="/divider.svg" alt="" width="100%" />
 
 ## Same program, three languages
 
@@ -54,7 +54,7 @@ public class Hello {
 }
 ```
 
-<img src="assets/divider.svg" alt="" width="100%" />
+<img src="/divider.svg" alt="" width="100%" />
 
 ## Activity
 
@@ -73,7 +73,7 @@ public class Hello {
 
 </div>
 
-<img src="assets/divider.svg" alt="" width="100%" />
+<img src="/divider.svg" alt="" width="100%" />
 
 ## Contact
 
@@ -84,4 +84,4 @@ public class Hello {
   <a href="mailto:YOUR@EMAIL.COM"><img src="https://img.shields.io/badge/Email-say%20hello-F3E9D7?style=for-the-badge&labelColor=7A1F2B&color=F3E9D7&logo=gmail&logoColor=B5532D" alt="Email" /></a>
 </p>
 
-<img src="assets/footer.svg" alt="Thanks for visiting" width="100%" />
+<img src="/footer.svg" alt="Thanks for visiting" width="100%" />
