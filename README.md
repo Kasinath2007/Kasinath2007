@@ -8,7 +8,7 @@
 <img src="/header.svg" alt="Kasinath: C, Python, Java" width="100%" />
 
 <p align="center">
-  <img src="/typing.svg" alt="Animated typing of Hello World in C, Python and Java" width="90%" />
+  <img src="/typing.svg" alt="Animated typing of Kasinath S in C, Python and Java" width="90%" />
 </p>
 
 <p align="center">
@@ -30,7 +30,7 @@
 
 ## Same program, three languages
 
-Print "Hello" three times.
+Print "Kasinath S" three times.
 
 ```c
 #include <stdio.h>
