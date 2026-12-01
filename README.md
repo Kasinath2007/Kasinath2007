@@ -24,8 +24,6 @@
 
 <img src="/langs.svg" alt="C, Python and Java" width="100%" />
 
-<sub>EDIT: add what you have built with each language.</sub>
-
 <img src="/divider.svg" alt="" width="100%" />
 
 ## Same program, three languages
@@ -55,9 +53,6 @@ public class Hello {
 ```
 
 <img src="/divider.svg" alt="" width="100%" />
-
-## Activity
-
 
 ## Contact
 
