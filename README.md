@@ -62,26 +62,13 @@ public class Hello {
 
 <img src="https://streak-stats.demolab.com?user=Kasinath2007&hide_border=true&background=F3E9D7&ring=7A1F2B&fire=B5532D&currStreakLabel=7A1F2B&sideLabels=3B2623&currStreakNum=2B1A17&sideNums=2B1A17&dates=7A5C4F" alt="Contribution streak" />
 
-<br>
-
-<img src="https://github-readme-stats.vercel.app/api?username=Kasinath2007&show_icons=true&hide_border=true&bg_color=F3E9D7&title_color=7A1F2B&text_color=3B2623&icon_color=B5532D" alt="GitHub stats" height="165" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kasinath2007&layout=compact&hide_border=true&bg_color=F3E9D7&title_color=7A1F2B&text_color=3B2623" alt="Top languages" height="165" />
-
-<br><br>
-
-<img src="https://raw.githubusercontent.com/Kasinath2007/Kasinath2007/github-contribution-grid-snake.svg" alt="Contribution snake" />
-
-</div>
-
-<img src="/divider.svg" alt="" width="100%" />
-
 ## Contact
 
 <!-- EDIT: replace the placeholders, delete the rows you don't use -->
 <p align="center">
   <a href="https://github.com/Kasinath2007"><img src="https://img.shields.io/badge/GitHub-Kasinath2007-F3E9D7?style=for-the-badge&labelColor=7A1F2B&color=F3E9D7&logo=github&logoColor=7A1F2B" alt="GitHub" /></a>
-  <a href="https://www.linkedin.com/in/YOUR-HANDLE"><img src="https://img.shields.io/badge/LinkedIn-YOUR--HANDLE-F3E9D7?style=for-the-badge&labelColor=7A1F2B&color=F3E9D7&logo=linkedin&logoColor=7A1F2B" alt="LinkedIn" /></a>
-  <a href="mailto:YOUR@EMAIL.COM"><img src="https://img.shields.io/badge/Email-say%20hello-F3E9D7?style=for-the-badge&labelColor=7A1F2B&color=F3E9D7&logo=gmail&logoColor=B5532D" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/kasinath2007"><img src="https://img.shields.io/badge/LinkedIn-kasinath2007-F3E9D7?style=for-the-badge&labelColor=7A1F2B&color=F3E9D7&logo=linkedin&logoColor=7A1F2B" alt="LinkedIn" /></a>
+  <a href="mailto:kasinathsuresh2007@gmail.com"><img src="https://img.shields.io/badge/Email-say%20hello-F3E9D7?style=for-the-badge&labelColor=7A1F2B&color=F3E9D7&logo=gmail&logoColor=B5532D" alt="Email" /></a>
 </p>
 
 <img src="/footer.svg" alt="Thanks for visiting" width="100%" />
