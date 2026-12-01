@@ -36,20 +36,20 @@ Print "Hello" three times.
 #include <stdio.h>
 
 int main(void) {
-    for (int i = 1; i <= 3; i++) printf("Hello #%d\n", i);
+    for (int i = 1; i <= 3; i++) printf("Kasinath S #%d\n", i);
     return 0;
 }
 ```
 
 ```python
 for i in range(1, 4):
-    print(f"Hello #{i}")
+    print(f"Kasinath S #{i}")
 ```
 
 ```java
 public class Hello {
     public static void main(String[] args) {
-        for (int i = 1; i <= 3; i++) System.out.println("Hello #" + i);
+        for (int i = 1; i <= 3; i++) System.out.println("Kasinath S #" + i);
     }
 }
 ```
