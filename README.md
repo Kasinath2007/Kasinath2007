@@ -58,7 +58,6 @@ public class Hello {
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=c,python,java,ts,react,tailwind,supabase,vite,git,github" alt="C, Python, Java, TypeScript, React, Tailwind CSS, Supabase, Vite, Git and GitHub" />
-  <a href="https://www.linkedin.com/in/kasinath2007"><img src="https://raw.githubusercontent.com/Kasinath2007/Kasinath2007/main/linkedin.svg" width="48" height="48" alt="LinkedIn profile" /></a>
 </p>
 
 <img src="/divider.svg" alt="" width="100%" />
