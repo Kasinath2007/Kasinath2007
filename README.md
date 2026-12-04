@@ -12,10 +12,10 @@
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Kasinath2007&label=VISITORS&color=7A1F2B&style=for-the-badge&labelColor=4A1220" alt="Profile visitors" />
-  <img src="https://img.shields.io/badge/C-7A1F2B?style=for-the-badge&logo=c&logoColor=F5ECDC&labelColor=4A1220" alt="C" />
-  <img src="https://img.shields.io/badge/Python-B5532D?style=for-the-badge&logo=python&logoColor=F5ECDC&labelColor=4A1220" alt="Python" />
-  <img src="https://img.shields.io/badge/Java-C08B5C?style=for-the-badge&logo=openjdk&logoColor=F5ECDC&labelColor=4A1220" alt="Java" />
+  <img src="https://komarev.com/ghpvc/?username=Kasinath2007&label=VISITORS&color=7A1F2B&style=for-the-badge&labelColor=4A1220" height="28" alt="Profile visitors" />
+  <img src="https://img.shields.io/badge/C-7A1F2B?style=for-the-badge&logo=c&logoColor=F5ECDC&labelColor=4A1220" height="28" alt="C" />
+  <img src="https://img.shields.io/badge/Python-B5532D?style=for-the-badge&logo=python&logoColor=F5ECDC&labelColor=4A1220" height="28" alt="Python" />
+  <img src="https://img.shields.io/badge/Java-C08B5C?style=for-the-badge&logo=openjdk&logoColor=F5ECDC&labelColor=4A1220" height="28" alt="Java" />
 </p>
 
 <img src="/divider.svg" alt="" width="100%" />
