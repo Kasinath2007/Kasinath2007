@@ -84,7 +84,7 @@ public class Hello {
 <!-- EDIT: replace the placeholders, delete the rows you don't use -->
 <p align="center">
   <a href="https://github.com/Kasinath2007"><img src="https://img.shields.io/badge/GitHub-Kasinath2007-F3E9D7?style=for-the-badge&labelColor=7A1F2B&color=F3E9D7&logo=github&logoColor=B5532D" alt="GitHub" /></a>
-  <a href="https://www.linkedin.com/in/kasinath2007"><img src="https://raw.githubusercontent.com/Kasinath2007/Kasinath2007/main/linkedin.svg" width="24" height="24" alt="LinkedIn logo" /><img src="https://img.shields.io/badge/LinkedIn-kasinath2007-F3E9D7?style=for-the-badge&labelColor=7A1F2B&color=F3E9D7" alt="LinkedIn: kasinath2007" /></a>
+  <a href="https://www.linkedin.com/in/kasinath2007"><img src="https://img.shields.io/badge/LinkedIn-kasinath2007-F3E9D7?style=for-the-badge&labelColor=7A1F2B&color=F3E9D7&logo=linkedin&logoColor=B5532D" alt="LinkedIn" /></a>
   <a href="https://www.instagram.com/_iam.kasi_"><img src="https://img.shields.io/badge/Instagram-_iam.kasi_-F3E9D7?style=for-the-badge&labelColor=7A1F2B&color=F3E9D7&logo=instagram&logoColor=B5532D" alt="LinkedIn" /></a>
   <a href="mailto:kasinathsuresh2007@gmail.com"><img src="https://img.shields.io/badge/Email-say%20hello-F3E9D7?style=for-the-badge&labelColor=7A1F2B&color=F3E9D7&logo=gmail&logoColor=B5532D" alt="Email" /></a>
 </p>
